@@ -1,0 +1,6 @@
+{
+  "name": "KimyoLab 3D — Virtual Kimyo Laboratoriyasi",
+  "description": "Real kimyo qonuniyatlari, stexiometriya, termodinamika va harorat ta'siriga asoslangan 2D reagentlar va 3D realistik laboratoriya muhiti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
